@@ -1,0 +1,23 @@
+body {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    margin-top: 100px;
+}
+
+/* Cartoon text */
+.cartoon {
+    font-size: 100px;
+    animation: dance 1s infinite alternate;
+}
+
+/* Dancing animation */
+@keyframes dance {
+    0% {
+        transform: rotate(-15deg) translateY(0);
+    }
+    100% {
+        transform: rotate(15deg) translateY(-20px);
+    }
+}
